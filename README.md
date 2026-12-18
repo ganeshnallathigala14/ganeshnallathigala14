@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Abhilash-nallam">
-    <img src="https://img.shields.io/github/followers/Abhilash-nallam?label=Followers&style=social" />
+  <a href="https://github.com/Ganesh Nallathigala">
+    <img src="https://img.shields.io/github/followers/Ganesh Nallathigala?label=Followers&style=social" />
   </a>
-  <a href="https://github.com/Abhilash-nallam">
+  <a href="https://github.com/Ganesh Nallathigala">
     <img src="https://img.shields.io/github/stars/Abhilash-nallam?label=Stars&style=social" />
   </a>
 </p>
