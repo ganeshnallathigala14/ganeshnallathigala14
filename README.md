@@ -1,125 +1,105 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abhilash+%F0%9F%91%8B;Full-Stack+Developer;Building+smart%2C+clean%2C+modern+apps" alt="Typing SVG" />
-</p>
+# 👋 Hi, I'm Ganesh Nallathigala
 
-<p align="center">
-  <a href="https://github.com/Ganesh Nallathigala">
-    <img src="https://img.shields.io/github/followers/Ganesh Nallathigala?label=Followers&style=social" />
-  </a>
-  <a href="https://github.com/Ganesh Nallathigala">
-    <img src="https://img.shields.io/github/stars/Ganesh Nallathigala?label=Stars&style=social" />
-  </a>
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=28\&pause=1000\&color=7C3AED\&center=true\&vCenter=true\&width=750\&lines=Hi%2C+I)'m+Ganesh+%F0%9F%91%8B;Python+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Smart+AI+Applications" alt="Typing SVG" /> \</p>
 
-<h3 align="center">🚀 Passionate Developer | Problem Solver | Tech Enthusiast</h3>
+\<p align="center">   \<a href="[https://github.com/ganeshnallathigala14](https://github.com/ganeshnallathigala14)">     \<img src="[https://img.shields.io/github/followers/ganeshnallathigala14?label=Followers&style=social](https://img.shields.io/github/followers/ganeshnallathigala14?label=Followers\&style=social)" />   \</a>   \<a href="[https://github.com/ganeshnallathigala14/5-projects](https://github.com/ganeshnallathigala14/5-projects)">     \<img src="[https://img.shields.io/github/stars/ganeshnallathigala14/5-projects?label=Stars&style=social](https://img.shields.io/github/stars/ganeshnallathigala14/5-projects?label=Stars\&style=social)" />   \</a> \</p>
 
-<p align="center">
-  I build digital products that are useful, scalable, and beautiful. I enjoy turning ideas into real-world experiences through code.
-</p>
+\<h3 align="center">🚀 Python Developer | AI Enthusiast | Problem Solver\</h3>
+
+\<p align="center">
+&#x20; Passionate about building innovative applications using Python, Artificial Intelligence, and Machine Learning. I enjoy transforming ideas into real-world projects.
+\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🌱 Currently learning and building modern web/mobile projects
-- 💡 Interested in full-stack development, UI/UX, and impactful applications
-- 🧩 Love solving real-world problems with elegant and efficient solutions
-- 🤝 Open to collaborations, internships, and freelance opportunities
-- 📌 Working with TypeScript, PHP, Dart, JavaScript, and modern web tools
+- 🎓 Passionate about programming and technology.
+- 🌱 Currently learning Python, AI, and Machine Learning.
+- 🤖 Interested in Artificial Intelligence and automation.
+- 💡 Enjoy building practical and innovative applications.
+- 🚀 Working on AI-powered projects using Streamlit.
+- 🤝 Open to learning, collaboration, and new opportunities.
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</p>
 
 ---
 
-## 🌟 Featured Projects
+## 🌟 Featured Projects – 5 AI Streamlit Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🔐 NEXORA</h3>
-      <p>Authentication platform built with modern security-focused architecture.</p>
-      <a href="https://github.com/Abhilash-nallam/NEXORA">View Project →</a>
-    </td>
-    <td width="50%">
-      <h3>🏥 Medicare</h3>
-      <p>Healthcare support platform designed to serve communities better.</p>
-      <a href="https://github.com/Abhilash-nallam/Medicare">View Project →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>📄 Docify</h3>
-      <p>Document studio project focused on smart digital document handling.</p>
-      <a href="https://github.com/Abhilash-nallam/Docify">View Project →</a>
-    </td>
-    <td width="50%">
-      <h3>🎵 Infinite-Music</h3>
-      <p>Music app concept built with Flutter for immersive mobile experiences.</p>
-      <a href="https://github.com/Abhilash-nallam/Infinite-Music">View Project →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🛒 DigiSeva-Center</h3>
-      <p>Public service platform built for efficient, user-friendly government assistance.</p>
-      <a href="https://github.com/Abhilash-nallam/DigiSeva-Center">View Project →</a>
-    </td>
-    <td width="50%">
-      <h3>🔒 Matrix Locker</h3>
-      <p>Secure data management app exploring mobile security and utility tools.</p>
-      <a href="https://github.com/Abhilash-nallam/matrix-locker">View Project →</a>
-    </td>
-  </tr>
-</table>
+### 1. 🖼️ Image Recognition
+
+An AI-based application focused on recognizing and identifying images.
+
+### 2. 📝 Text Summarization
+
+An NLP-based application that generates shorter summaries from long text.
+
+### 3. 🎨 Text to Image
+
+An AI application that transforms text descriptions into images.
+
+### 4. 🔊 Text to Voice
+
+An application that converts written text into speech.
+
+### 5. 🎙️ Voice to Text
+
+An AI-powered application that converts audio or speech into text.
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/ganeshnallathigala14/5-projects](https://github.com/ganeshnallathigala14/5-projects)">
+&#x20;   \<img src="[https://img.shields.io/badge/View_All_5_Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_All_5_Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 💻 Technologies Used
+
+- Python
+- Streamlit
+- Artificial Intelligence
+- Natural Language Processing (NLP)
+- Machine Learning
+- Git & GitHub
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ganesh Nallathigalashow_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=ganeshnallathigala14&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=ganeshnallathigala14\&show_icons=true\&theme=radical\&hide_border=true)" alt="GitHub Stats" />
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhilash-nallam&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshnallathigala14&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshnallathigala14\&layout=compact\&theme=radical\&hide_border=true)" alt="Top Languages" />
+\</p>
 
 ---
 
 ## 📫 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/Abhilash-nallam">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/your-profile">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/ganeshnallathigala14](https://github.com/ganeshnallathigala14)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abhilash-nallam&label=Profile+Views&color=7C3AED&style=flat-square" />
-</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=ganeshnallathigala14&label=Profile+Views&color=7C3AED&style=flat-square](https://komarev.com/ghpvc/?username=ganeshnallathigala14\&label=Profile+Views\&color=7C3AED\&style=flat-square)" /> \</p>
 
-<p align="center">
-  <strong>Thanks for visiting my profile ❤️</strong>
-</p>
+\<p align="center">   \<strong>Thanks for visiting my GitHub profile! ❤️\</strong> \</p>
+
+\<p align="center">
+&#x20; ⭐ Don't forget to star my projects if you like them!
+\</p>
