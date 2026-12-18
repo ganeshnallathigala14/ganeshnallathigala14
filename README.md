@@ -91,7 +91,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abhilash-nallam&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ganesh Nallathigalashow_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
 </p>
 
 <p align="center">
