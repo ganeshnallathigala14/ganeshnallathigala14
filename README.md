@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/github/followers/Ganesh Nallathigala?label=Followers&style=social" />
   </a>
   <a href="https://github.com/Ganesh Nallathigala">
-    <img src="https://img.shields.io/github/stars/Abhilash-nallam?label=Stars&style=social" />
+    <img src="https://img.shields.io/github/stars/Ganesh Nallathigala?label=Stars&style=social" />
   </a>
 </p>
 
